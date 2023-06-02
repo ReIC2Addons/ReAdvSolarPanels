@@ -290,8 +290,7 @@ public class TileEntityMolecularAssembler extends TileEntityInventory implements
 	public void addInformation( ItemStack stack, List< String > tooltip, ITooltipFlag advanced )
 	{
 		super.addInformation( stack, tooltip, advanced );
-		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[]
-		{ this.getSinkTier() } ) );
+		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[] { this.getSinkTier() } ) );
 	}
 
 	public ContainerBase< TileEntityMolecularAssembler > getGuiContainer( EntityPlayer player )

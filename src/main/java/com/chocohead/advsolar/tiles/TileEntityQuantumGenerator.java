@@ -129,8 +129,7 @@ public class TileEntityQuantumGenerator extends TileEntityInventory implements I
 	public void addInformation( ItemStack stack, List< String > tooltip, ITooltipFlag advanced )
 	{
 		super.addInformation( stack, tooltip, advanced );
-		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[]
-		{ "Variable" } ) );
+		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[] { "Variable" } ) );
 	}
 
 	public ContainerBase< TileEntityQuantumGenerator > getGuiContainer( EntityPlayer player )

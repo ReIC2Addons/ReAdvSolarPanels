@@ -97,8 +97,7 @@ public final class AdvancedSolarPanels
 	{
 		ItemColors itemcolors = event.getItemColors();
 		IItemColor iitemcolor = ( IItemColor ) ( ( Map< ?, ? > ) ReflectionUtil.getFieldValue( ReflectionUtil.getField( ItemColors.class, Map.class ), itemcolors ) ).get( Items.LEATHER_BOOTS.delegate );
-		itemcolors.registerItemColorHandler( iitemcolor, new Item[]
-		{ ASP_Items.HYBRID_SOLAR_HELMET.getInstance(), ASP_Items.ULTIMATE_HYBRID_SOLAR_HELMET.getInstance() } );
+		itemcolors.registerItemColorHandler( iitemcolor, new Item[] { ASP_Items.HYBRID_SOLAR_HELMET.getInstance(), ASP_Items.ULTIMATE_HYBRID_SOLAR_HELMET.getInstance() } );
 	}
 
 	@EventHandler

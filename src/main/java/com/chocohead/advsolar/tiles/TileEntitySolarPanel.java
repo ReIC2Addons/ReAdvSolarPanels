@@ -181,8 +181,7 @@ public abstract class TileEntitySolarPanel extends TileEntityInventory implement
 	public void addInformation( ItemStack stack, List< String > tooltip, ITooltipFlag advanced )
 	{
 		super.addInformation( stack, tooltip, advanced );
-		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[]
-		{ this.tier } ) );
+		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[] { this.tier } ) );
 	}
 
 	public ContainerBase< ? extends TileEntitySolarPanel > getGuiContainer( EntityPlayer player )

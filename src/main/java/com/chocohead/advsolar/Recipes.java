@@ -172,14 +172,12 @@ final class Recipes
 
 	private static void addCompressorRecipe( IRecipeInput input, ItemStack output )
 	{
-		ic2.api.recipe.Recipes.compressor.addRecipe( input, ( NBTTagCompound ) null, false, new ItemStack[]
-		{ output } );
+		ic2.api.recipe.Recipes.compressor.addRecipe( input, ( NBTTagCompound ) null, false, new ItemStack[] { output } );
 	}
 
 	private static void addExtrudingRecipe( IRecipeInput input, ItemStack output )
 	{
-		ic2.api.recipe.Recipes.metalformerExtruding.addRecipe( input, ( NBTTagCompound ) null, false, new ItemStack[]
-		{ output } );
+		ic2.api.recipe.Recipes.metalformerExtruding.addRecipe( input, ( NBTTagCompound ) null, false, new ItemStack[] { output } );
 	}
 
 	static void addMolecularTransformerRecipes()

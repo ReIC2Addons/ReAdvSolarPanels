@@ -28,8 +28,7 @@ public final class JEICompat implements IModPlugin
 {
 	public void register( IModRegistry registry )
 	{
-		registry.addRecipeClickArea( TransparentDynamicGUI.class, 23, 48, 10, 15, new String[]
-		{ TEs.molecular_transformer.getName() } );
+		registry.addRecipeClickArea( TransparentDynamicGUI.class, 23, 48, 10, 15, new String[] { TEs.molecular_transformer.getName() } );
 		this.addMachineRecipes( registry, new JEICompat.MolecularTransformerCategory( registry.getJeiHelpers().getGuiHelper() ), JEICompat.MolecularTransformerRecipeWrapper.RECIPE_WRAPPER );
 	}
 
@@ -38,8 +37,7 @@ public final class JEICompat implements IModPlugin
 	{
 		registry.addRecipeCategories( category );
 		registry.addRecipes( wrappergen.getRecipeList( category ), category.getUid() );
-		registry.addRecipeCatalyst( category.getBlockStack(), new String[]
-		{ category.getUid() } );
+		registry.addRecipeCatalyst( category.getBlockStack(), new String[] { category.getUid() } );
 	}
 
 	public static class CustomHeightDynamicCategory< T > extends DynamicCategory< T >
