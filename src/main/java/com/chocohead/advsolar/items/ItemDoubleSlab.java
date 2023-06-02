@@ -40,7 +40,7 @@ public class ItemDoubleSlab extends ItemBlock implements IItemModelProvider
 	@SideOnly( Side.CLIENT )
 	public void registerModels( ItemName name )
 	{
-		ModelLoader.setCustomModelResourceLocation( this, 0, new ModelResourceLocation( "advanced_solar_panels:" + this.location, ( String ) null ) );
+		ModelLoader.setCustomModelResourceLocation( this, 0, new ModelResourceLocation( "advanced_solar_panels:" + this.location, null ) );
 	}
 
 	@SuppressWarnings( "deprecation" )
@@ -56,7 +56,8 @@ public class ItemDoubleSlab extends ItemBlock implements IItemModelProvider
 
 		if( !StackUtil.isEmpty( itemstack ) && player.canPlayerEdit( pos, facing, itemstack ) && world.mayPlace( block, pos, false, facing, player ) )
 		{
-			if( this.placeBlockAt( itemstack, player, world, pos, facing, hitX, hitY, hitZ, block.getStateFromMeta( this.getMetadata( itemstack.getMetadata() ) ) ) )
+			// SanyaSho: fix dupe
+			if( this.placeBlockAt( itemstack, player, world, pos, facing, hitX, hitY, hitZ, this.block.getStateFromMeta( this.getMetadata( itemstack.getMetadata() ) ) ) )
 			{
 				SoundType soundtype = this.block.getSoundType( iblockstate, world, pos, player );
 				world.playSound( player, pos, soundtype.getPlaceSound(), SoundCategory.BLOCKS, ( soundtype.getVolume() + 1.0F ) / 2.0F, soundtype.getPitch() * 0.8F );
