@@ -13,7 +13,7 @@ apply plugin: 'net.minecraftforge.gradle'
 apply plugin: 'eclipse'
 apply plugin: 'maven-publish'
 
-version = '4.4.0' // SanyaSho: original version is 4.3.0
+version = '4.4.1' // SanyaSho: original version is 4.3.0
 group = 'com.chocohead.advsolar' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'advanced_solar_panels'
 

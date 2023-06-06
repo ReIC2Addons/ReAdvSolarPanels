@@ -35,7 +35,7 @@ import org.apache.logging.log4j.Logger;
 	modid = "advanced_solar_panels",
 	name = "Advanced Solar Panels",
 	dependencies = "required-after:ic2@[2.8.74,);",
-	version = "4.4.0", // SanyaSho: original version is 4.3.0
+	version = "4.4.1", // SanyaSho: original version is 4.3.0
 	acceptedMinecraftVersions = "[1.12,1.12.2]"
 )
 public final class AdvancedSolarPanels
