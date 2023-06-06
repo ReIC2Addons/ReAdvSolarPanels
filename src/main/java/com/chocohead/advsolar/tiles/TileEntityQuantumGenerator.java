@@ -130,6 +130,7 @@ public class TileEntityQuantumGenerator extends TileEntityInventory implements I
 	{
 		super.addInformation( stack, tooltip, advanced );
 		tooltip.add( Localization.translate( "ic2.item.tooltip.PowerTier", new Object[] { "Variable" } ) );
+		tooltip.add( Localization.translate( "advanced_solar_panels.machines.quantum_generator.creative_only" ) );
 	}
 
 	public ContainerBase< TileEntityQuantumGenerator > getGuiContainer( EntityPlayer player )

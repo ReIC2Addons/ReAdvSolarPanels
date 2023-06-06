@@ -1,5 +1,6 @@
 advanced_solar_panels.machines.molecular_transformer=Molecular Transformer
 advanced_solar_panels.machines.quantum_generator=Quantum Generator
+advanced_solar_panels.machines.quantum_generator.creative_only=Creative only
 advanced_solar_panels.machines.advanced_solar_panel=Advanced Solar Panel
 advanced_solar_panels.machines.hybrid_solar_panel=Hybrid Solar Panel
 advanced_solar_panels.machines.ultimate_solar_panel=Ultimate Hybrid Solar Panel
